@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <dialog open>
+        <h1>Welcome to Tic Tac Toe, enter player names to begin!</h1>
+        <form>
+            <label for="player1">Player 1</label>
+            <input type="text" id="player1" value="Bob">
+            <label for="player2">Player 2</label>
+            <input type="text" id="player2" value="Tim">
+            <button type="button" id="playerButton">Submit</button>
+        </form>
+    </dialog>
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Mark</th>
+                <th>Score</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td id="player1Name"></td>
+                <td>X</td>
+                <td id="player1Score">0</td>
+            </tr>
+            <tr>
+                <td id="player2Name"></td>
+                <td>O</td>
+                <td id="player2Score">0</td>
+            </tr>
+        </tbody>
+    </table>
+    <div id="main">
+        <div id="1"></div>
+        <div id="2"></div>
+        <div id="3"></div>
+        <div id="4"></div>
+        <div id="5"></div>
+        <div id="6"></div>
+        <div id="7"></div>
+        <div id="8"></div>
+        <div id="9"></div>
+    </div>
+    <dialog id="end">
+        <h1 id="announcement"></h1>
+        <form>
+            <button type="button" id="changeOpp">Change Opponent</button>
+            <button type="button" id="rematch">Rematch</button>
+        </form>
+    </dialog>
+</body>
+</html>

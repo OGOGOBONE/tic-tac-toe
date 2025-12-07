@@ -1,0 +1,60 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+}
+
+dialog {
+    width: 90vw;
+    height: 90vh;
+}
+
+div {
+    border: 1px solid black;
+    text-align: center;
+    font-size: 180px;
+    margin: 0;
+    padding: 0;
+}
+
+#main {
+    width: 60vw;
+    height: 60vh;
+    display: grid;
+    grid-template: repeat(3, 1fr) / repeat(3, 1fr);
+}
+
+table {
+  width: 100%; /* Make the table take full width of its container */
+  border-collapse: collapse; /* Collapse borders between cells for a cleaner look */
+  margin: 0px 0; /* Add some vertical space above and below the table */
+  font-family: Arial, sans-serif; /* Set a common, readable font */
+}
+
+th, td {
+  border: 1px solid #ddd; /* Light grey border for all cells */
+  padding: 8px; /* Padding inside cells for content spacing */
+  text-align: center; /* Align text to the left within cells */
+}
+
+th {
+  background-color: #f2f2f2; /* Light grey background for table headers */
+  color: #333; /* Darker text color for headers */
+  font-weight: bold; /* Make header text bold */
+}
+
+tr:nth-child(even) {
+  background-color: #f9f9f9; /* Zebra striping for alternating row colors */
+}
+
+tr:hover {
+  background-color: #e6e6e6; /* Highlight row on hover */
+}
